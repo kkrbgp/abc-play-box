@@ -1,5 +1,5 @@
 /* ABC Play Box offline helper: keeps the app and its icons on the device so it opens without internet. */
-const CACHE = 'abc-play-box-v9';
+const CACHE = 'abc-play-box-v12';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
